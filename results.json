@@ -1,0 +1,44 @@
+[
+  {
+    "mode": "flood",
+    "num_queries": 10,
+    "avg_latency": 0.0022631406784057615,
+    "throughput": 333.4210944704124,
+    "success_rate": 1.0
+  },
+  {
+    "mode": "flood",
+    "num_queries": 20,
+    "avg_latency": 0.0021006107330322266,
+    "throughput": 364.5303123139566,
+    "success_rate": 1.0
+  },
+  {
+    "mode": "flood",
+    "num_queries": 40,
+    "avg_latency": 0.002365034818649292,
+    "throughput": 336.11234987128245,
+    "success_rate": 1.0
+  },
+  {
+    "mode": "walk",
+    "num_queries": 10,
+    "avg_latency": 0.0007518132527669271,
+    "throughput": 1.2420807176088369,
+    "success_rate": 0.6
+  },
+  {
+    "mode": "walk",
+    "num_queries": 20,
+    "avg_latency": 0.0007699595557318793,
+    "throughput": 0.9039892282640348,
+    "success_rate": 0.45
+  },
+  {
+    "mode": "walk",
+    "num_queries": 40,
+    "avg_latency": 0.0011722207069396972,
+    "throughput": 0.9939797606594855,
+    "success_rate": 0.5
+  }
+]
